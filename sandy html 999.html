@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ようこそ youkoso selamat datang <dialog>
+</dialog>ようこそ Portofolio Sandy</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#06325e;
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* BACKGROUND TULISAN JEPANG */
+
+body::before{
+    content:"こんにちは コンニチハ サムライ 日本 東京 アニメ さくら JAPAN";
+    position:fixed;
+    content:"こんにちは コンニチハ サムライ SANZZ 東京 アニメ さくら SANDY JAPAN";
+    position:fixed;
+    position:fixed;
+    top:10%;
+    left:3%;
+    font-size:80px;
+    color:rgba(255, 255, 255, 0.25);
+    line-height:120px;
+    transform:rotate(-8deg);
+    z-index:-1;
+    width:100%;
+}
+
+/* BENDERA JEPANG */
+
+body::after{
+    content:"";
+    position:fixed;
+    top:20px;
+    right:20px;
+    width:140px;
+    height:140px;
+    background:
+    radial-gradient(circle at center, red 35%, transparent 36%),
+    white;
+    border-radius:50%;
+    box-shadow:0 0 20px rgba(255,255,255,0.3);
+    z-index:-1;
+}
+
+/* HEADER */
+
+header{
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(5px);
+    padding:20px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+header h1{
+    color:#66ccff;
+    margin-bottom:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00ccff;
+}
+
+/* SECTION */
+
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.card{
+    width:90%;
+    max-width:950px;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#66ccff;
+}
+
+/* HOME */
+
+.home{
+    text-align:center;
+}
+
+.home img{"C:\Users\Hype GLK\Downloads\WhatsApp Image 2026-05-19 at 10.07.58.jpeg"
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border:5px solid #66ccff;
+    object-fit:cover;
+    margin-bottom:20px;
+    box-shadow:0 0 20px #00ccff;
+}
+
+.quote{
+    margin-top:15px;
+    font-style:italic;
+    color:#cceeff;
+    font-size:20px;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table, th, td{
+    border:1px solid #66ccff;
+}
+
+th{
+    background:#003366;
+}
+
+th, td{
+    padding:12px;
+    text-align:left;
+}
+
+/* SKILL */
+
+.skill{
+    margin:20px 0;
+}
+
+.bar{
+    width:100%;
+    background:#222;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.fill{
+    height:22px;
+    background:linear-gradient(to right,#00ccff,#0066ff);
+    text-align:right;
+    line-height:22px;
+    padding-right:10px;
+    color:white;
+    font-size:12px;
+}
+
+/* GALLERY */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.gallery div{
+    background:rgba(255,255,255,0.1);
+    border-radius:15px;
+    padding:10px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.gallery div:hover{
+    transform:scale(1.05);
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* KONTAK */
+
+.contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* COUNTRY */
+
+.country{
+    text-align:center;
+}
+
+.flag{
+    width:250px;
+    height:150px;
+    background:white;
+    margin:30px auto;
+    position:relative;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(255,255,255,0.3);
+}
+
+.flag::before{
+    content:"";
+    position:absolute;
+    width:80px;
+    height:80px;
+    background:red;
+    border-radius:50%;
+    top:35px;
+    left:85px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.5);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>PORTOFOLIO SANDY</h1>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#biodata">Biodata</a>
+<a href="#skill">Skill</a>
+<a href="#portfolio">Portofolio</a>
+<a href="#contact">Kontak</a>
+<a href="#music">Musik</a>
+<a href="#country">Country</a>
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section id="home">
+
+<div class="card home">
+
+<img src="C:\Users\Hype GLK\Downloads\WhatsApp Image 2026-05-19 at 10.07.58.jpeg" alt="Foto Profil">
+
+<h2>ようこそ YOUKOSO SELAMAT DATANG DI</h2>
+
+<h2>PORTOFOLIO</h2>
+
+<h2>Muhammad Sandy Permana</h2>
+
+<p class="quote">
+"MOTO もと"
+</p>
+
+
+<p class="quote">
+"Tetap bersujud mau terwujud atau tidak terwujud."
+</p>
+
+</div>
+
+</section>
+
+<!-- BIODATA -->
+
+<section id="biodata わたし">
+
+<div class="card">
+
+<h2>Biodata わたし</h2>
+
+<table>
+
+<tr>
+<th>Nama 名</th>
+<td>Muhammad Sandy Permana</td>
+</tr>
+
+<tr>
+<th>Kelas けらす</th>
+<td>XA</td>
+</tr>
+
+<tr>
+<th>Jurusan じゅるさ</th>
+<td>TKJ Teknik Komputer Jaringan</td>
+</tr>
+
+<tr>
+<th>Hobi ほび</th>
+<td>Menggambar</td>
+</tr>
+
+<tr>
+<th>Cita-cita した</th>
+<td>Pengusaha</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<!-- SKILL -->
+
+<section id="skill">
+
+<div class="card">
+
+<h2>Skill</h2>
+
+<div class="skill">
+<p>Desain</p>
+
+<div class="bar">
+<div class="fill" style="width:90%">
+90%
+</div>
+</div>
+</div>
+
+<div class="skill">
+<p>Editing</p>
+
+<div class="bar">
+<div class="fill" style="width:80%">
+80%
+</div>
+</div>
+</div>
+
+<div class="skill">
+<p>Gaming</p>
+
+<div class="bar">
+<div class="fill" style="width:95%">
+95%
+</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- PORTOFOLIO -->
+
+<section id="portfolio">
+
+<div class="card">
+
+<h2>Portofolio / Karya</h2>
+
+<div class="gallery">
+
+<div>
+<img src="https://via.placeholder.com/300x200" alt="">
+<p>Desain Poster</p>
+</div>
+
+<div>
+<img src="https://via.placeholder.com/300x200" alt="">
+<p>Foto Kegiatan</p>
+</div>
+
+<div>
+<img src="https://via.placeholder.com/300x200" alt="">
+<p>Project Sekolah TKJ</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- KONTAK -->
+
+<section id="contact">
+
+<div class="card contact">
+
+<h2>Kontak</h2>
+
+<p><b>Email :</b> sansandi63191@gmail.com</p>
+
+<p><b>Instagram :</b> @why_sann</p>
+
+<p><b>WhatsApp :</b> 083871208206</p>
+
+</div>
+
+</section>
+
+<!-- MUSIK -->
+
+<section id="music">
+
+<div class="card">
+
+<h2>Musik Favorit</h2>
+
+<table>
+
+<tr>
+<th>Judul Musik ムシ</th>
+<th>Penyanyi アルちせ</th>
+</tr>
+
+<tr>
+<td>Terbuang Dalam Waktu</td>
+<td>Barasuara</td>
+</tr>
+<td>sukidakara</td>
+<td>yuika</td>
+</tr>
+<td>cant help falling in love</td>
+<td>elvis</td>
+
+</table>
+
+</div>
+
+</section>
+
+<!-- COUNTRY -->
+
+<section id="country">
+
+<div class="card country">
+
+<h2>Why i do like japanese?</h2>
+
+<h1>JEPANG</h1>
+
+<div class="flag"></div>
+
+<p>
+karenaaaaaa aku menyukai Jepang karena budaya, teknologi, huruf dan bahasa serta keindahan negaranya.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Muhammad Sandy Permana
+</p>
+
+</footer>
+
+</body>
+</html>
+<!-- EFEK HUJAN -->
+<div class="rain"></div>
+
+<style>
+    <!-- HUJAN -->
+<div class="rain"></div>
+
+<style>
+.rain{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:9999;
+}
+
+.drop{
+    position:absolute;
+    bottom:100%;
+    width:2px;
+    height:80px;
+    background:linear-gradient(transparent, rgba(255,255,255,0.5));
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(120vh);
+    }
+}
+</style>
+
+<script>
+const rain = document.querySelector('.rain');
+
+for(let i=0; i<150; i++){
+
+    let drop = document.createElement('div');
+    drop.classList.add('drop');
+
+    drop.style.left = Math.random() * 100 + 'vw';
+    drop.style.animationDuration = (0.3 + Math.random() * 0.5) + 's';
+    drop.style.opacity = Math.random();
+
+    rain.appendChild(drop);
+}
+</script>
+<!-- SAKURA -->
+<div class="sakura-container"></div>
+
+<style>
+.sakura-container{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:9998;
+}
+
+.sakura{
+    position:absolute;
+    top:-10%;
+    color:pink;
+    animation:sakuraFall linear infinite;
+}
+
+@keyframes sakuraFall{
+    0%{
+        transform:translateX(0) rotate(0deg);
+    }
+
+    100%{
+        transform:
+        translateY(110vh)
+        translateX(200px)
+        rotate(360deg);
+    }
+}
+</style>
+
+<script>
+const sakuraContainer =
+document.querySelector(".sakura-container");
+
+for(let i=0; i<40; i++){
+
+    let sakura =
+    document.createElement("div");
+
+    sakura.classList.add("sakura");
+
+    sakura.innerHTML = "🌸";
+
+    sakura.style.left =
+    Math.random()*100 + "vw";
+
+    sakura.style.fontSize =
+    (10 + Math.random()*20) + "px";
+
+    sakura.style.animationDuration =
+    (5 + Math.random()*10) + "s";
+
+    sakura.style.opacity =
+    Math.random();
+
+    sakuraContainer.appendChild(sakura);
+}
+</script>
+<!-- HUJAN -->
+<div class="rain"></div>
+
+<style>
+
+body{
+    margin:0;
+    background:#050816;
+    position:relative;
+    overflow-x:hidden;
+}
+
+/* CONTAINER HUJAN */
+.rain{
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:300vh;
+
+    pointer-events:none;
+    overflow:hidden;
+
+    z-index:9999;
+}
+
+/* TETESAN */
+.drop{
+    position:absolute;
+
+    width:2px;
+    height:80px;
+
+    background:
+    linear-gradient(
+    transparent,
+    rgba(255,255,255,0.5));
+
+    animation:fall linear infinite;
+}
+
+/* ANIMASI */
+@keyframes fall{
+
+    to{
+        transform:
+        translateY(320vh);
+    }
+}
+
+</style>
+
+<script>
+
+const rain =
+document.querySelector('.rain');
+
+for(let i=0; i<180; i++){
+
+    let drop =
+    document.createElement('div');
+
+    drop.classList.add('drop');
+
+    drop.style.left =
+    Math.random()*100 + 'vw';
+
+    drop.style.top =
+    Math.random()*-300 + 'vh';
+
+    drop.style.animationDuration =
+    (0.4 + Math.random()*0.5) + 's';
+
+    drop.style.opacity =
+    Math.random();
+
+    rain.appendChild(drop);
+}
+
+</script>
+</body>
